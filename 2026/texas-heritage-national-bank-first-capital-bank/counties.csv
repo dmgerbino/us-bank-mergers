@@ -1,0 +1,7 @@
+fips,county,state,market_deposits,buyer_deposits,target_deposits,buyer_share,target_share,combined_share,combined_rank,hhi_before,hhi_after,hhi_change,competitors,credit_union_share,credit_union_figures_allocated
+48343,Morris,TX,299824000,162646000,0,54.247,0.0,54.247,1,3560,3560,0,4,0.0,yes
+48459,Upshur,TX,1491454499,415050000,0,27.829,0.0,27.829,1,1913,1913,0,7,21.713,yes
+48223,Hopkins,TX,1396455772,150234000,0,10.758,0.0,10.758,4,2369,2369,0,8,10.231,yes
+48113,Dallas,TX,340205005267,83988000,0,0.025,0.0,0.025,99,2202,2202,0,146,2.556,yes
+48197,Hardeman,TX,112406000,0,35587000,0.0,31.659,31.659,2,3909,3909,0,2,0.0,yes
+48485,Wichita,TX,5122356534,0,61189000,0.0,1.195,1.195,12,1645,1645,0,19,20.679,yes

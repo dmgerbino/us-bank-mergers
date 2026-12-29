@@ -1,0 +1,1037 @@
+{
+ "slug": "atlanticus-axiom-bank",
+ "deal": {
+  "slug": "atlanticus-axiom-bank",
+  "site": "bank",
+  "track": "nonbank_bank",
+  "announced": "2026-12-14",
+  "buyer": {
+   "name": "Atlanticus Holdings Corporation",
+   "short": "Atlanticus",
+   "hc": "Atlanticus Holdings Corporation (Nasdaq: ATLC), a consumer credit company with no bank",
+   "cert": null,
+   "city": "Atlanta",
+   "state": "GA"
+  },
+  "target": {
+   "name": "Axiom Bank, N.A.",
+   "short": "Axiom",
+   "hc": "Axiom Bancshares, Inc.",
+   "cert": 31390,
+   "city": "Maitland",
+   "state": "FL"
+  },
+  "price": 87.2,
+  "price_kind": "book",
+  "price_text": "All stock, priced at Axiom's book value just before closing, after deal costs. That was $87.2 million on Sept. 30, 2026.",
+  "consideration": "stock",
+  "structure": "An interim bank owned by Atlanticus merges into Axiom Bank, which keeps its name and national charter. Atlanticus becomes a bank holding company supervised by the Federal Reserve.",
+  "expected_close": "Not given; the agreement ends if the deal has not closed by Dec. 31, 2027",
+  "approvals": "The OCC and the Federal Reserve; shareholders of both companies. Axiom must hold capital of at least 9.25% of its assets at closing.",
+  "retention": "Axiom's management team stays in place.",
+  "termination_fee": "None",
+  "related_party": "The Hanna family owns a majority of Atlanticus and substantially all of Axiom Bancshares, according to the filing.",
+  "advisors": "Atlanticus' special committee used independent financial and legal advisors it did not name.",
+  "sources": [
+   [
+    "Press release (SEC exhibit 99.1)",
+    "https://www.sec.gov/Archives/edgar/data/0001464343/000143774926039567/ex_1057714.htm"
+   ],
+   [
+    "Atlanticus 8-K",
+    "https://www.sec.gov/Archives/edgar/data/0001464343/000143774926039567/atlc20261213_8k.htm"
+   ],
+   [
+    "Banking Dive",
+    "https://www.bankingdive.com/news/fintech-atlanticus-buy-small-orlando-bank/877356/"
+   ]
+  ],
+  "stated": {
+   "target_assets_m": 716,
+   "combined_assets_b": 8.5
+  }
+ },
+ "meta": {
+  "buyer": null,
+  "target": {
+   "trend": [
+    {
+     "q": "Q4 2024",
+     "nim": 4.43,
+     "roa": -0.25,
+     "cof": 2.2
+    },
+    {
+     "q": "Q1 2025",
+     "nim": 3.78,
+     "roa": 0.04,
+     "cof": 2.16
+    },
+    {
+     "q": "Q2 2025",
+     "nim": 3.98,
+     "roa": -0.39,
+     "cof": 2.09
+    },
+    {
+     "q": "Q3 2025",
+     "nim": 4.28,
+     "roa": -0.58,
+     "cof": 2.22
+    },
+    {
+     "q": "Q4 2025",
+     "nim": 3.85,
+     "roa": -0.43,
+     "cof": 2.02
+    },
+    {
+     "q": "Q1 2026",
+     "nim": 3.71,
+     "roa": -0.07,
+     "cof": 1.99
+    },
+    {
+     "q": "Q2 2026",
+     "nim": 4.36,
+     "roa": 0.41,
+     "cof": 1.95
+    },
+    {
+     "q": "Q3 2026",
+     "nim": 3.98,
+     "roa": -0.1,
+     "cof": 2.07
+    }
+   ],
+   "name": "AXIOM BANK NATIONAL ASSN",
+   "rssd": null,
+   "hc_rssd": "3837962",
+   "hc_name": "AXIOM BANCSHARES INC",
+   "cert": 31390,
+   "fdic_url": "https://banks.data.fdic.gov/bankfind-suite/bankfind/details/31390",
+   "api_url": "https://api.fdic.gov/banks/financials?filters=CERT:31390"
+  }
+ },
+ "facts": {
+  "t_assets": {
+   "value": 716471000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_loans": {
+   "value": 496779000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_deposits": {
+   "value": 622186000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_equity": {
+   "value": 86658000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_tier1": {
+   "value": 87134000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_leverage": {
+   "value": 11.966013850989937,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "ratio"
+  },
+  "t_cblr": {
+   "value": 1,
+   "unit": "flag",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "flag"
+  },
+  "t_acl": {
+   "value": 4149000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_construction": {
+   "value": 33955000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_multifamily": {
+   "value": 12998000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_nonres_nonowner": {
+   "value": 100088000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_nonres_owner": {
+   "value": 14751000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_resi": {
+   "value": 1000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance",
+   "note": "1-4 family residential, including home equity lines"
+  },
+  "t_farmland": {
+   "value": 0.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_ci": {
+   "value": 258734000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_consumer": {
+   "value": 40756000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_ag": {
+   "value": 0.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_cre": {
+   "value": 147041000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance",
+   "note": "construction + multifamily + non-owner-occupied nonfarm nonresidential"
+  },
+  "t_cap_base": {
+   "value": 91283000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance",
+   "note": "Tier 1 capital + allowance for credit losses"
+  },
+  "t_cre_ratio": {
+   "value": 161.08256740028264,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "ratio"
+  },
+  "t_cons_ratio": {
+   "value": 37.19750665512746,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "ratio"
+  },
+  "t_cre_headroom": {
+   "value": 126808000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance",
+   "note": "300% of capital base minus CRE"
+  },
+  "t_cons_headroom": {
+   "value": 57328000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance",
+   "note": "100% of capital base minus construction"
+  },
+  "t_cre_growth_36m": {
+   "value": 1.3139581352405338,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2023 to Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "change"
+  },
+  "t_noncurrent_ratio": {
+   "value": 0.5571894142063171,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "ratio",
+   "note": "loans 90+ days past due or nonaccrual, over total loans"
+  },
+  "t_brokered": {
+   "value": 65378000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_brokered_share": {
+   "value": 10.507790274933862,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "ratio"
+  },
+  "t_uninsured": {
+   "value": 252414000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance",
+   "note": "estimated uninsured deposits (RC-O memo 2)"
+  },
+  "t_uninsured_share": {
+   "value": 40.568897403670285,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "ratio"
+  },
+  "t_employees": {
+   "value": 148,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "balance"
+  },
+  "t_cof": {
+   "value": 2.07,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "quarter, annualized",
+   "note": "interest expense over average earning assets"
+  },
+  "t_nim": {
+   "value": 3.98,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "quarter, annualized"
+  },
+  "t_roa": {
+   "value": -0.1,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "quarter, annualized"
+  },
+  "t_ni_q": {
+   "value": -187000.0,
+   "unit": "usd",
+   "as_of": "Q3 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "quarter",
+   "note": "Q3 2026 net income: year-to-date Sept. 30 minus year-to-date June 30"
+  },
+  "t_ni_ytd": {
+   "value": 446000.0,
+   "unit": "usd",
+   "as_of": "Jan. 1 to Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:31390",
+   "basis": "year to date"
+  },
+  "t_branches": {
+   "value": 7,
+   "unit": "count",
+   "as_of": "June 30, 2026",
+   "source": "https://api.fdic.gov/banks/sod?filters=CERT:31390%20AND%20YEAR:2026",
+   "basis": "balance",
+   "note": "Summary of Deposits offices"
+  },
+  "t_sod_deposits": {
+   "value": 636421000.0,
+   "unit": "usd",
+   "as_of": "June 30, 2026",
+   "source": "https://api.fdic.gov/banks/sod?filters=CERT:31390%20AND%20YEAR:2026",
+   "basis": "balance"
+  },
+  "price": {
+   "value": 87200000.0,
+   "unit": "usd",
+   "as_of": "announcement",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "Axiom's book value at Sept. 30, 2026 after deal costs, per the announcement"
+  },
+  "price_to_book": {
+   "value": 100.62544716010062,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "announced value over call report equity at Sept. 30, 2026"
+  },
+  "t_excess_over_925": {
+   "value": 20860432.5,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "Tier 1 above the 9.25% leverage condition in the agreement"
+  },
+  "n_counties": {
+   "value": 4,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where either party has a branch"
+  },
+  "n_overlap": {
+   "value": 0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where both parties have a branch"
+  },
+  "n_lead_after": {
+   "value": 0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where the combined entity ranks first"
+  },
+  "n_top3_after": {
+   "value": 0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where the combined entity ranks in the top three"
+  },
+  "n_hhi_screen": {
+   "value": 0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties with post-deal HHI above 1,800 and a change above 200"
+  },
+  "n_cu_heavy": {
+   "value": 0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where credit unions hold an estimated 25% or more of deposits"
+  },
+  "top_county_share": {
+   "value": 0.8562673243176819,
+   "unit": "pct",
+   "as_of": "June 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "highest combined county deposit share: Orange"
+  },
+  "b_mkt_dep": {
+   "value": 0.0,
+   "unit": "usd",
+   "as_of": "June 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer deposits in the county table"
+  },
+  "t_mkt_dep": {
+   "value": 636421000.0,
+   "unit": "usd",
+   "as_of": "June 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target deposits in the county table"
+  }
+ },
+ "counties": [
+  {
+   "fips": "12095",
+   "county": "Orange",
+   "state": "FL",
+   "market": 52398939823.79013,
+   "buyer_dep": 0.0,
+   "target_dep": 448675000.0,
+   "buyer_share": 0.0,
+   "target_share": 0.8562673243176819,
+   "combined_share": 0.8562673243176819,
+   "buyer_rank": null,
+   "target_rank": 24,
+   "combined_rank": 24,
+   "hhi_before": 849.1360139934333,
+   "hhi_after": 849.1360139934333,
+   "hhi_change": 0.0,
+   "competitors": 61,
+   "median_competitor": 240953000.0,
+   "cu_share": 16.71560121873586,
+   "overlap": false,
+   "buyer_alloc": false,
+   "target_alloc": false,
+   "leader_after": false,
+   "top3_after": false
+  },
+  {
+   "fips": "12127",
+   "county": "Volusia",
+   "state": "FL",
+   "market": 16293447685.700762,
+   "buyer_dep": 0.0,
+   "target_dep": 104269000.0,
+   "buyer_share": 0.0,
+   "target_share": 0.6399443629816123,
+   "combined_share": 0.6399443629816123,
+   "buyer_rank": null,
+   "target_rank": 22,
+   "combined_rank": 22,
+   "hhi_before": 765.3685058261431,
+   "hhi_after": 765.3685058261431,
+   "hhi_change": 0.0,
+   "competitors": 28,
+   "median_competitor": 304622000.0,
+   "cu_share": 23.733151879785535,
+   "overlap": false,
+   "buyer_alloc": false,
+   "target_alloc": false,
+   "leader_after": false,
+   "top3_after": false
+  },
+  {
+   "fips": "12105",
+   "county": "Polk",
+   "state": "FL",
+   "market": 21016258457.598473,
+   "buyer_dep": 0.0,
+   "target_dep": 46619000.0,
+   "buyer_share": 0.0,
+   "target_share": 0.22182349962081285,
+   "combined_share": 0.22182349962081285,
+   "buyer_rank": null,
+   "target_rank": 23,
+   "combined_rank": 23,
+   "hhi_before": 1769.0173833367605,
+   "hhi_after": 1769.0173833367605,
+   "hhi_change": 0.0,
+   "competitors": 26,
+   "median_competitor": 228756634.84,
+   "cu_share": 21.57013089054142,
+   "overlap": false,
+   "buyer_alloc": false,
+   "target_alloc": false,
+   "leader_after": false,
+   "top3_after": false
+  },
+  {
+   "fips": "12097",
+   "county": "Osceola",
+   "state": "FL",
+   "market": 6959788516.077368,
+   "buyer_dep": 0.0,
+   "target_dep": 36858000.0,
+   "buyer_share": 0.0,
+   "target_share": 0.5295850572881153,
+   "combined_share": 0.5295850572881153,
+   "buyer_rank": null,
+   "target_rank": 19,
+   "combined_rank": 19,
+   "hhi_before": 1019.7247851899003,
+   "hhi_after": 1019.7247851899003,
+   "hhi_change": 0.0,
+   "competitors": 20,
+   "median_competitor": 211457416.6989796,
+   "cu_share": 20.49650665077062,
+   "overlap": false,
+   "buyer_alloc": false,
+   "target_alloc": false,
+   "leader_after": false,
+   "top3_after": false
+  }
+ ],
+ "cu_allocation": [
+  {
+   "fips": "12095",
+   "cu": "5536",
+   "branches_in_county": 2,
+   "branches_total": 393,
+   "weight": 0.005089058524173028,
+   "shares_total": 173548340108.0,
+   "allocated": 883197659.5826972
+  },
+  {
+   "fips": "12095",
+   "cu": "9915",
+   "branches_in_county": 11,
+   "branches_total": 15,
+   "weight": 0.7333333333333333,
+   "shares_total": 889005511.0,
+   "allocated": 651937374.7333333
+  },
+  {
+   "fips": "12095",
+   "cu": "16979",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 4118408.0,
+   "allocated": 4118408.0
+  },
+  {
+   "fips": "12095",
+   "cu": "18708",
+   "branches_in_county": 7,
+   "branches_total": 15,
+   "weight": 0.4666666666666667,
+   "shares_total": 2433906542.0,
+   "allocated": 1135823052.9333334
+  },
+  {
+   "fips": "12095",
+   "cu": "24223",
+   "branches_in_county": 2,
+   "branches_total": 10,
+   "weight": 0.2,
+   "shares_total": 1208383223.0,
+   "allocated": 241676644.6
+  },
+  {
+   "fips": "12095",
+   "cu": "24631",
+   "branches_in_county": 1,
+   "branches_total": 5,
+   "weight": 0.2,
+   "shares_total": 393387892.0,
+   "allocated": 78677578.4
+  },
+  {
+   "fips": "12095",
+   "cu": "24935",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 2973277.0,
+   "allocated": 2973277.0
+  },
+  {
+   "fips": "12095",
+   "cu": "61170",
+   "branches_in_county": 1,
+   "branches_total": 18,
+   "weight": 0.05555555555555555,
+   "shares_total": 1135181430.0,
+   "allocated": 63065635.0
+  },
+  {
+   "fips": "12095",
+   "cu": "61844",
+   "branches_in_county": 1,
+   "branches_total": 39,
+   "weight": 0.02564102564102564,
+   "shares_total": 7128417939.0,
+   "allocated": 182779947.15384614
+  },
+  {
+   "fips": "12095",
+   "cu": "62715",
+   "branches_in_county": 1,
+   "branches_total": 25,
+   "weight": 0.04,
+   "shares_total": 2367681266.0,
+   "allocated": 94707250.64
+  },
+  {
+   "fips": "12095",
+   "cu": "66258",
+   "branches_in_county": 2,
+   "branches_total": 36,
+   "weight": 0.05555555555555555,
+   "shares_total": 1592535896.0,
+   "allocated": 88474216.44444445
+  },
+  {
+   "fips": "12095",
+   "cu": "67297",
+   "branches_in_county": 2,
+   "branches_total": 70,
+   "weight": 0.02857142857142857,
+   "shares_total": 7705344843.0,
+   "allocated": 220152709.8
+  },
+  {
+   "fips": "12095",
+   "cu": "67319",
+   "branches_in_county": 3,
+   "branches_total": 5,
+   "weight": 0.6,
+   "shares_total": 52546467.0,
+   "allocated": 31527880.2
+  },
+  {
+   "fips": "12095",
+   "cu": "67344",
+   "branches_in_county": 2,
+   "branches_total": 10,
+   "weight": 0.2,
+   "shares_total": 566552269.0,
+   "allocated": 113310453.8
+  },
+  {
+   "fips": "12095",
+   "cu": "67349",
+   "branches_in_county": 1,
+   "branches_total": 2,
+   "weight": 0.5,
+   "shares_total": 112552661.0,
+   "allocated": 56276330.5
+  },
+  {
+   "fips": "12095",
+   "cu": "68417",
+   "branches_in_county": 12,
+   "branches_total": 30,
+   "weight": 0.4,
+   "shares_total": 4839895466.0,
+   "allocated": 1935958186.4
+  },
+  {
+   "fips": "12095",
+   "cu": "68490",
+   "branches_in_county": 5,
+   "branches_total": 99,
+   "weight": 0.050505050505050504,
+   "shares_total": 11290830315.0,
+   "allocated": 570243955.3030303
+  },
+  {
+   "fips": "12095",
+   "cu": "68600",
+   "branches_in_county": 3,
+   "branches_total": 67,
+   "weight": 0.04477611940298507,
+   "shares_total": 8647625304.0,
+   "allocated": 387207103.1641791
+  },
+  {
+   "fips": "12095",
+   "cu": "68645",
+   "branches_in_county": 3,
+   "branches_total": 98,
+   "weight": 0.030612244897959183,
+   "shares_total": 19607921673.0,
+   "allocated": 600242500.1938776
+  },
+  {
+   "fips": "12095",
+   "cu": "68671",
+   "branches_in_county": 1,
+   "branches_total": 91,
+   "weight": 0.01098901098901099,
+   "shares_total": 16680233985.0,
+   "allocated": 183299274.56043956
+  },
+  {
+   "fips": "12095",
+   "cu": "68702",
+   "branches_in_county": 10,
+   "branches_total": 36,
+   "weight": 0.2777777777777778,
+   "shares_total": 3406614378.0,
+   "allocated": 946281771.6666666
+  },
+  {
+   "fips": "12095",
+   "cu": "68706",
+   "branches_in_county": 6,
+   "branches_total": 7,
+   "weight": 0.8571428571428571,
+   "shares_total": 334677716.0,
+   "allocated": 286866613.71428573
+  },
+  {
+   "fips": "12127",
+   "cu": "19605",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 19839405.0,
+   "allocated": 19839405.0
+  },
+  {
+   "fips": "12127",
+   "cu": "60497",
+   "branches_in_county": 1,
+   "branches_total": 14,
+   "weight": 0.07142857142857142,
+   "shares_total": 2429389939.0,
+   "allocated": 173527852.7857143
+  },
+  {
+   "fips": "12127",
+   "cu": "66258",
+   "branches_in_county": 1,
+   "branches_total": 36,
+   "weight": 0.027777777777777776,
+   "shares_total": 1592535896.0,
+   "allocated": 44237108.222222224
+  },
+  {
+   "fips": "12127",
+   "cu": "67297",
+   "branches_in_county": 10,
+   "branches_total": 70,
+   "weight": 0.14285714285714285,
+   "shares_total": 7705344843.0,
+   "allocated": 1100763549.0
+  },
+  {
+   "fips": "12127",
+   "cu": "67344",
+   "branches_in_county": 1,
+   "branches_total": 10,
+   "weight": 0.1,
+   "shares_total": 566552269.0,
+   "allocated": 56655226.9
+  },
+  {
+   "fips": "12127",
+   "cu": "68417",
+   "branches_in_county": 5,
+   "branches_total": 30,
+   "weight": 0.16666666666666666,
+   "shares_total": 4839895466.0,
+   "allocated": 806649244.3333334
+  },
+  {
+   "fips": "12127",
+   "cu": "68490",
+   "branches_in_county": 5,
+   "branches_total": 99,
+   "weight": 0.050505050505050504,
+   "shares_total": 11290830315.0,
+   "allocated": 570243955.3030303
+  },
+  {
+   "fips": "12127",
+   "cu": "68645",
+   "branches_in_county": 5,
+   "branches_total": 98,
+   "weight": 0.05102040816326531,
+   "shares_total": 19607921673.0,
+   "allocated": 1000404166.9897959
+  },
+  {
+   "fips": "12127",
+   "cu": "68702",
+   "branches_in_county": 1,
+   "branches_total": 36,
+   "weight": 0.027777777777777776,
+   "shares_total": 3406614378.0,
+   "allocated": 94628177.16666667
+  },
+  {
+   "fips": "12105",
+   "cu": "196",
+   "branches_in_county": 2,
+   "branches_total": 25,
+   "weight": 0.08,
+   "shares_total": 2702353371.0,
+   "allocated": 216188269.68
+  },
+  {
+   "fips": "12105",
+   "cu": "227",
+   "branches_in_county": 1,
+   "branches_total": 47,
+   "weight": 0.02127659574468085,
+   "shares_total": 24678779391.0,
+   "allocated": 525080412.5744681
+  },
+  {
+   "fips": "12105",
+   "cu": "13704",
+   "branches_in_county": 1,
+   "branches_total": 2,
+   "weight": 0.5,
+   "shares_total": 27702503.0,
+   "allocated": 13851251.5
+  },
+  {
+   "fips": "12105",
+   "cu": "18708",
+   "branches_in_county": 1,
+   "branches_total": 15,
+   "weight": 0.06666666666666667,
+   "shares_total": 2433906542.0,
+   "allocated": 162260436.13333333
+  },
+  {
+   "fips": "12105",
+   "cu": "23020",
+   "branches_in_county": 3,
+   "branches_total": 10,
+   "weight": 0.3,
+   "shares_total": 1647492539.0,
+   "allocated": 494247761.7
+  },
+  {
+   "fips": "12105",
+   "cu": "24703",
+   "branches_in_county": 2,
+   "branches_total": 9,
+   "weight": 0.2222222222222222,
+   "shares_total": 411880994.0,
+   "allocated": 91529109.77777778
+  },
+  {
+   "fips": "12105",
+   "cu": "62514",
+   "branches_in_county": 1,
+   "branches_total": 76,
+   "weight": 0.013157894736842105,
+   "shares_total": 14762197417.0,
+   "allocated": 194239439.6973684
+  },
+  {
+   "fips": "12105",
+   "cu": "67668",
+   "branches_in_county": 1,
+   "branches_total": 13,
+   "weight": 0.07692307692307693,
+   "shares_total": 574848369.0,
+   "allocated": 44219105.307692304
+  },
+  {
+   "fips": "12105",
+   "cu": "68187",
+   "branches_in_county": 1,
+   "branches_total": 40,
+   "weight": 0.025,
+   "shares_total": 5050864833.0,
+   "allocated": 126271620.825
+  },
+  {
+   "fips": "12105",
+   "cu": "68600",
+   "branches_in_county": 16,
+   "branches_total": 67,
+   "weight": 0.23880597014925373,
+   "shares_total": 8647625304.0,
+   "allocated": 2065104550.2089553
+  },
+  {
+   "fips": "12105",
+   "cu": "68645",
+   "branches_in_county": 3,
+   "branches_total": 98,
+   "weight": 0.030612244897959183,
+   "shares_total": 19607921673.0,
+   "allocated": 600242500.1938776
+  },
+  {
+   "fips": "12097",
+   "cu": "5536",
+   "branches_in_county": 1,
+   "branches_total": 393,
+   "weight": 0.002544529262086514,
+   "shares_total": 173548340108.0,
+   "allocated": 441598829.7913486
+  },
+  {
+   "fips": "12097",
+   "cu": "9915",
+   "branches_in_county": 1,
+   "branches_total": 15,
+   "weight": 0.06666666666666667,
+   "shares_total": 889005511.0,
+   "allocated": 59267034.06666667
+  },
+  {
+   "fips": "12097",
+   "cu": "67344",
+   "branches_in_county": 1,
+   "branches_total": 10,
+   "weight": 0.1,
+   "shares_total": 566552269.0,
+   "allocated": 56655226.9
+  },
+  {
+   "fips": "12097",
+   "cu": "68417",
+   "branches_in_county": 1,
+   "branches_total": 30,
+   "weight": 0.03333333333333333,
+   "shares_total": 4839895466.0,
+   "allocated": 161329848.86666667
+  },
+  {
+   "fips": "12097",
+   "cu": "68600",
+   "branches_in_county": 1,
+   "branches_total": 67,
+   "weight": 0.014925373134328358,
+   "shares_total": 8647625304.0,
+   "allocated": 129069034.3880597
+  },
+  {
+   "fips": "12097",
+   "cu": "68645",
+   "branches_in_county": 1,
+   "branches_total": 98,
+   "weight": 0.01020408163265306,
+   "shares_total": 19607921673.0,
+   "allocated": 200080833.39795917
+  },
+  {
+   "fips": "12097",
+   "cu": "68702",
+   "branches_in_county": 4,
+   "branches_total": 36,
+   "weight": 0.1111111111111111,
+   "shares_total": 3406614378.0,
+   "allocated": 378512708.6666667
+  }
+ ],
+ "proximity": {
+  "method": "not applicable: the buyer has no branches",
+  "pairs": []
+ },
+ "method": {
+  "cu_allocation": "Credit unions don\u2019t report deposits by branch, so each one\u2019s total (Sept. 30, 2026) is split across counties by its number of branches in each. Census population figures, the usual weights, weren\u2019t reachable for this draft.",
+  "bank_deposits": "Bank deposits by county come from the FDIC branch survey of June 30, 2026, for every bank in each county.",
+  "vintage": "County deposits are June 30, 2026 (bank branches) and Sept. 30, 2026 (credit unions); balance-sheet figures are Sept. 30, 2026."
+ }
+}

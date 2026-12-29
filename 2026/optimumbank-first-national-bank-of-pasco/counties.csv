@@ -1,0 +1,4 @@
+fips,county,state,market_deposits,buyer_deposits,target_deposits,buyer_share,target_share,combined_share,combined_rank,hhi_before,hhi_after,hhi_change,competitors,credit_union_share,credit_union_figures_allocated
+12011,Broward,FL,76104250921,1180060000,0,1.551,0.0,1.551,14,1007,1007,0,62,6.726,yes
+12086,Miami-Dade,FL,218604965200,36501000,0,0.017,0.0,0.017,73,615,615,0,81,3.512,yes
+12101,Pasco,FL,13023352003,0,234142000,0.0,1.798,1.798,17,741,741,0,30,28.34,yes

@@ -1,0 +1,5 @@
+fips,county,state,market_deposits,buyer_deposits,target_deposits,buyer_share,target_share,combined_share,combined_rank,hhi_before,hhi_after,hhi_change,competitors,credit_union_share,credit_union_figures_allocated
+12095,Orange,FL,52398939824,0,448675000,0.0,0.856,0.856,24,849,849,0,61,16.716,yes
+12127,Volusia,FL,16293447686,0,104269000,0.0,0.64,0.64,22,765,765,0,28,23.733,yes
+12105,Polk,FL,21016258458,0,46619000,0.0,0.222,0.222,23,1769,1769,0,26,21.57,yes
+12097,Osceola,FL,6959788516,0,36858000,0.0,0.53,0.53,19,1020,1020,0,20,20.497,yes

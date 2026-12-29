@@ -1,0 +1,4 @@
+fips,county,state,market_deposits,buyer_deposits,target_deposits,buyer_share,target_share,combined_share,combined_rank,hhi_before,hhi_after,hhi_change,competitors,credit_union_share,credit_union_figures_allocated
+25005,Bristol,MA,20789477884,831592000,0,4.0,0.0,4.0,10,668,668,0,34,19.82,yes
+25023,Plymouth,MA,22025286235,777527000,0,3.53,0.0,3.53,8,1097,1097,0,28,15.792,yes
+25017,Middlesex,MA,96059506009,0,773165000,0.0,0.805,0.805,29,587,587,0,79,13.451,yes
